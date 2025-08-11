@@ -1,0 +1,32 @@
+/* Simple, modern styling with emphasis on whitespace */
+:root{
+  --primary-orange: #ff6a00;
+  --primary-turquoise: #16c3b9;
+  --primary-blue: #1e90ff;
+  --card-radius: .75rem;
+}
+
+body { font-family: system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; }
+
+.theme-card { border-radius: var(--card-radius); overflow: hidden; }
+.theme-preview { height: 140px; border-radius: .5rem  .5rem 0 0; }
+
+.theme-orange { background: linear-gradient(135deg, #ff9b59, #ff6a00); }
+.theme-turquoise { background: linear-gradient(135deg, #8ef6e4, #16c3b9); }
+.theme-blue { background: linear-gradient(135deg, #6fb0ff, #1e90ff); }
+
+.card { border-radius: var(--card-radius); }
+
+.pricing-scroll { max-height: 420px; overflow: auto; padding-right: 6px; }
+
+.sticky-box { position: sticky; top: 1rem; border-radius: .5rem; }
+
+.select-theme.active, .select-plan.active { border-width: 2px; }
+
+@media (max-width: 576px){
+  .theme-preview { height: 120px; }
+  .pricing-scroll { max-height: 360px; }
+}
+
+/* Accessibility focus */
+button:focus, a:focus, input:focus, select:focus, textarea:focus { outline: 3px solid rgba(30,144,255,0.12); outline-offset: 2px; }
